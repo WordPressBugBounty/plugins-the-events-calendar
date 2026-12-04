@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'the-events-calendar/tribe-common',
-    'pretty_version' => 'dev-release/M26.tangela',
-    'version' => 'dev-release/M26.tangela',
-    'reference' => '3d20fe111c1a5478fdd777accb347233935f7af4',
+    'pretty_version' => 'dev-release/M26.tyranitar',
+    'version' => 'dev-release/M26.tyranitar',
+    'reference' => 'ee592606b66d3d3c68b758946f2e3c077235fce0',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
